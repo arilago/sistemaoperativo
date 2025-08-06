@@ -1,0 +1,19 @@
+h1, h2{
+    font-family: Arial, Helvetica, sans-serif;
+    color: red;
+}
+
+div{
+
+    padding: 20px;
+    margin: 20px 0;
+    background-color: aqua;
+    border: 2px solid red;
+    border-radius: 5px;
+}
+
+.encabezadoDeportes{
+
+        font-size: 20;
+        color:blue;
+}
